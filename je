@@ -1,0 +1,50 @@
+// pages/index.js
+export default function Home() {
+  return (
+    <div style={styles.container}>
+      <header style={styles.header}>
+        <h1 style={styles.title}>Welcome to My Vercel Website</h1>
+        <p style={styles.subtitle}>Fast, simple, and ready to deploy!</p>
+      </header>
+      <main style={styles.main}>
+        <section style={styles.section}>
+          <h2>About</h2>
+          <p>This is a minimal website built with Next.js and ready for Vercel deployment.</p>
+        </section>
+        <section style={styles.section}>
+          <h2>Features</h2>
+          <ul>
+            <li>Server-side rendering</li>
+            <li>Easy deployment on Vercel</li>
+            <li>Responsive design</li>
+          </ul>
+        </section>
+      </main>
+      <footer style={styles.footer}>
+        <p>© 2025 My Vercel Website</p>
+      </footer>
+    </div>
+  )
+}
+
+const styles = {
+  container: { fontFamily: 'Arial, sans-serif', textAlign: 'center', color: '#333', margin: 0, padding: 0 },
+  header: { backgroundColor: '#0070f3', color: '#fff', padding: '50px 20px' },
+  title: { margin: 0, fontSize: '3rem' },
+  subtitle: { marginTop: '10px', fontSize: '1.5rem' },
+  main: { padding: '50px 20px' },
+  section: { marginBottom: '40px' },
+  footer: { backgroundColor: '#f5f5f5', padding: '20px', fontSize: '0.9rem' }
+}
+// pages/_app.js
+import '../styles/globals.css'
+
+export default function App({ Component, pageProps }) {
+  return <Component {...pageProps} />
+}
+/* styles/globals.css */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
